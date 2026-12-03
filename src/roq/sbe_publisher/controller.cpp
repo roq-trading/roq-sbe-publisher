@@ -4,6 +4,8 @@
 
 #include "roq/logging.hpp"
 
+#include "roq/client/factory.hpp"
+
 #include "roq/service/factory.hpp"
 
 using namespace std::literals;
@@ -42,7 +44,7 @@ auto create_service(auto &handler, auto &settings, auto &context) {
 }
 
 auto create_dispatcher(auto &settings, auto &config, auto &context, auto &params) {
-  return client::Poller::create(settings, config, context, params);
+  return client::Factory::create_poller(settings, config, context, params);
 }
 }  // namespace
 

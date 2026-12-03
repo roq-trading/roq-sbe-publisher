@@ -4,9 +4,9 @@
 
 #include <memory>
 
-#include "roq/client/poller.hpp"
-
 #include "roq/io/context.hpp"
+
+#include "roq/client/poller.hpp"
 
 #include "roq/service/dispatcher.hpp"
 
